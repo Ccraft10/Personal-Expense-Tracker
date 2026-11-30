@@ -1,17 +1,15 @@
 /* styles.css — modern glass UI, light / dark themes, big rounded "mobile-app" tiles */
  
-@font-face {
-  font-family: "Cinzel";
-  src: url("../fonts/Cinzel.ttf") format("truetype");
-  font-weight: 400 900;
-}
-
 :root {
-  --bg: #ffffff; --card: #f5f7fb; --text: #14171c; --muted: #5d6675; --border: #dfe4ec;
-  --primary: #0b5ed7; --accent: #ffd400; --ok: #1f9d55; --warn: #d99100; --danger: #d63a3a;
-  /* Replace with the official PSU typeface (see the guide, Step 9) */
-  --psu-font: "Cinzel", Georgia, serif;
-}
+  --bg: #f3f6fc; --bg2: #e8eefb; --card: #ffffff; --glass: rgba(255,255,255,.74);
+  --text: #0f172a; --muted: #64748b; --border: #e1e7f3;
+  --primary: #0b5ed7; --primary2: #6d5dfc; --accent: #ffd400;
+  --ok: #12b76a; --warn: #f79009; --danger: #f04438;
+  --grad: linear-gradient(135deg, #0b5ed7 0%, #6d5dfc 100%);
+  --shadow: 0 16px 36px -16px rgba(15,23,42,.32);
+  --shadow-s: 0 2px 12px rgba(15,23,42,.06);
+  /* Replace with the official PSU typeface (see the guide, Step 10) */
+  --psu-font: Georgia, "Times New Roman", serif;
 }
 [data-theme="dark"] {
   --bg: #080c18; --bg2: #0e1427; --card: #121a2e; --glass: rgba(18,26,46,.74);
